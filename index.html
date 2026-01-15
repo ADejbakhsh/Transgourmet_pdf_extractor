@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Extracteur Factures Transgourmet</title>
+    
+    <!-- SEO & Méta-données -->
+    <title>Extracteur Factures Transgourmet - Convertisseur PDF vers CSV/Excel</title>
+    <meta name="description" content="Outil gratuit pour extraire automatiquement les lignes de factures PDF Transgourmet vers un fichier CSV compatible Excel. Traitement 100% local et sécurisé.">
+    <meta name="keywords" content="Transgourmet, extraction pdf, facture vers excel, comptabilité, conversion csv, outil gratuit">
+    <meta name="author" content="Grizzly">
+    <meta name="robots" content="index, follow">
     
     <!-- Tailwind CSS pour le style -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -113,7 +119,8 @@
                             </select>
                         </div>
 
-                        <div class="bg-blue-50 p-3 rounded-lg border border-blue-100">
+                        <!-- Zone TVA masquée via la classe 'hidden' -->
+                        <div class="bg-blue-50 p-3 rounded-lg border border-blue-100 hidden">
                             <h4 class="text-xs font-bold text-blue-800 uppercase mb-1">Codes TVA détectés</h4>
                             <div id="tax-legend" class="text-xs text-blue-700 space-y-1">
                                 <p class="italic opacity-70">Aucun fichier analysé...</p>
